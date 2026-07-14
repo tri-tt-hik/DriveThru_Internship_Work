@@ -1,0 +1,9 @@
+[submodule "Medical_Document_Processing_Applciation"]
+	path = Medical_Document_Processing_Applciation
+	url = https://github.com/tri-tt-hik/DriveThru.git
+[submodule "Document_Processing_Workflow_Builder"]
+	path = Document_Processing_Workflow_Builder
+	url = https://github.com/tri-tt-hik/DriveThru_Doc_Workflow.git
+[submodule "Context_Engineering_Workflow_Builder"]
+	path = Context_Engineering_Workflow_Builder
+	url = https://github.com/tri-tt-hik/DriveThru_Context_Workflow.git
